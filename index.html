@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GROCERY</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="My Name">
+</head>
+
+<body>
+    <h1>ITEMS AVAILABLE:</h1>
+    <h2>IPAD - 10 pesos</h2>
+    <h2>IPHONE - 5 pesos</h2>
+    <h1> -----------------</h1>
+
+    <h3>Hi! Could u please enter your name?</h3>
+
+    <form name="Grocery-checkout" action="checkout.html" onsubmit="return validateForm();">
+        <label for="username">Username:</label>
+        <input type="text" name="username" id="username" required pattern="[A-Za-z\d_\.]*" placeholder="Enter Username">
+
+        <br>
+
+        <h3>How many of each item would you like to purchase?</h3>
+        <label for="ipad">IPAD: </label>
+        <input type="number" name="amountofipads" id="amountofipads" required min="0">
+
+        <br><br>
+
+        <label for="iphone">IPHONE: </label>
+        <input type="number" name="amountofiphones" id="amountofiphones" required min="0">
+
+        <h3>How much money do you have for the payment?</h3>
+        <label for="money">Amount of money: </label>
+        <input type="number" name="payment" id="payment" required min="1" placeholder="Enter payment">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    <script src="index.js"></script>
+</body>
+
+</html>
